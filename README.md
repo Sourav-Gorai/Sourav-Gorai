@@ -1,5 +1,5 @@
 # 💫 About Me:
-Currenty i am studying on Maulana Abul Kalam azad University of technology.<br>Looking for IT sector job , where i improve my knowledge.<br>Currently i am learn about Full-Stack Development(MERN).<br>Passout Year 2027.
+Currenty i am studying on Maulana Abul Kalam azad University of technology.<br>Looking for a job , where i improve my knowledge.<br>Currently i am learn about Full-Stack Development(MERN).<br>Passout Year 2027.
 
 
 ## 🌐 Socials:
